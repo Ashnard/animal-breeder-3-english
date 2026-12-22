@@ -1,0 +1,17 @@
+rom/
+build/
+work/
+release/
+gbemu-cli/
+fonts/
+.agents/
+.claude/
+skills-lock.json
+script/jp.txt
+__pycache__/
+*.gb
+*.gbc
+*.sav
+*.srm
+*.state
+*.bin

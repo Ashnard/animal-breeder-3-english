@@ -1,0 +1,402 @@
+344	 very 
+349	Oh!|There's a wild {1C02} here!
+350	It seems to be watching us...
+351	Shall we propose|marriage?|@2Yes@7No
+352	Let's not today.
+353	Oh!|It ran away!
+354	It looks like the answer is yes!
+355	Then let's go see the fortune-teller.
+356	Nothing seems to be here.
+357	Oh!|There's a wild {1C02} here!
+359	There doesn't seem to be a pet here...
+361	{1C04} looks happy and well.
+362	What will you do?|@2See next|@2Quit
+363	What will you do?
+364	Study
+365	Discipline
+366	Play
+367	Exercise
+368	Feed
+369	Rest
+370	Other
+371	Go Out
+372	Diary
+373	Mood improved!
+374	Heart became kinder!
+375	Personality became brighter!
+376	Mood got worse.
+377	Heart became tougher!
+378	Personality became gloomier.
+379	Looks like a hearty meal!
+380	Now that's a full belly.
+381	Huh?!|Already full, it seems...
+382	|Observe||History||Animals||Trade
+384	Chatting
+385	Morals
+386	Math
+387	Reading
+388	Art
+389	Music
+390	Tricks
+391	Greetings
+392	Error
+393	Praise
+394	Encourage
+395	Yell
+396	Flatter
+397	Stroke
+398	Scold
+399	Pamper
+400	Comfort
+401	Janken
+402	Hiding
+403	Mimicry
+404	Dancing
+405	Karaoke
+406	Style
+407	Walk
+408	Hiking
+409	Jogging
+410	Racing
+411	Swimming
+412	Ball Catch
+413	Ball Riding
+414	Weights
+415	Gymnastics
+416	Meat
+417	Fish
+418	Grass
+419	Bugs
+420	Bones
+421	Microbes
+422	Rice
+423	Water
+424	Milk
+425	Vitamins
+426	There is no save data.
+427	Please choose a file.
+428	What shall we talk about today?
+429	Guess you didn't get it...
+430	Oh! You got it!
+431	Good Lessons
+432	Happy Times
+433	Fun Times
+434	Funny Stories
+435	Your Crush
+436	Tearjerkers
+437	Sad Times
+438	Worries
+439	Angry Times
+440	Regrets
+441	Grumbles
+442	Hard Times
+443	Annoyances
+444	Insults
+445	Rumors
+446	Gossip
+447	Today we'll study morals.
+448	People call it having "morals"... and so... that means...
+449	So at times like that... Do you see?
+450	Oh!|There's a 1-yen coin on the ground!
+451	Oh!|There's a 5-yen coin on the ground!
+452	Oh!|There's a 10-yen coin on the ground!
+453	Oh!|There's a 50-yen coin on the ground!
+454	Oh!|There's a 100-yen coin on the ground!
+455	Oh!|There's a 500-yen coin on the ground!
+456	Oh!|There's a 1,000-yen bill on the ground!
+457	Oh!|There's a 5,000-yen bill on the ground!
+458	Oh!|There's a 10,000-yen bill on the ground!
+459	Now... What will you do...?
+460	Oh! You took it to the police box! Great! Well done!
+461	Pretending not to notice... Oh well...
+462	Today we'll practice math!
+463	@2This is a spot-the-|@2difference game.||Look at the first picture, then the second one, and find what has changed.
+464	Memorize this picture very carefully...
+465	Now find what is different...
+466	You did it!|That's correct!!!
+467	Too bad!|Try again next time!
+468	Hey, that's a pretty good drawing!
+469	You still need more practice...
+470	All right, time to practice tricks!
+471	Spin around!
+472	Shake your head!
+473	Jump!
+474	Smarts went up a lot!
+475	Smarts went up a little.
+476	Oh! You did it well!
+477	All right, let's practice greetings...
+478	Even animals need good communication...
+479	And so... at times like that... cheerfully... Do you see?
+480	No good...|You need a little more practice...
+481	"Ding-dong!"
+482	Perfect timing.|{1C00}!|Go say hello!
+483	"Oh? What a cute pet. And it can say hello! Well, I'll come again."
+484	Well done!|{1C00}!
+485	"Package for you! Oh, a pet... Ha ha ha! How cute..."
+486	No good...|You need a little more practice...
+487	Which book shall we read today?
+488	@1Dictionary
+489	@1Novel
+490	@1Textbook
+491	@1Picture Book
+492	@1Biography
+493	@1Atlas
+494	@1Newspaper
+495	@1Poetry
+496	@1Bible
+497	@1Phone Book
+498	@1???
+499	@1Photo Album
+500	@1Magazine
+501	@1Manga
+502	@1Game Mag
+503	@1Racy Book
+504	Today we have a music lesson!
+505	Listen to the notes and memorize them well!
+506	Now I'll play the notes!
+508	Now! Which note was it?
+509	Ding-dong! Correct!
+510	Stop the spinning panels with the A Button. (Press the A Button to start.)
+511	You did it!|Great success!!!
+512	Today we have a dance lesson!
+513	{1C00}!|Let's dance!
+514	Oh, you did it well!
+515	Today we have a karaoke lesson!
+516	{1C00}!|Let's sing!
+517	Press the button that matches
+518	each symbol as it drifts by.
+519	All right!|Let's play mimicry!
+520	I'll call out some moves, so remember them well.
+521	This time I won't say them out loud!
+522	(Quickly tap the button shown in the message.)
+523	@5Here we go!
+524	@3--- ? ---
+525	@3--- Right ---
+526	@3--- Left ---
+527	@3--- Up ---
+528	@3--- Down ---
+529	@3--- A ---
+530	@3--- B ---
+531	All right, well done.|{1C00}!
+532	All right!|{1C00}!|Let's play janken!
+533	Choose rock, scissors or paper.
+535	All right!|Today, hide-and-seek!
+536	Now where are you hiding...?
+537	Found you!
+538	Where were you...?
+539	That was good exercise...
+540	Oh no!!|Someone is drowning!!
+541	What will you do?|Go help!|Call someone!
+542	You did it!!|The person was rescued safely!
+543	Sigh...|You ended up being rescued instead...
+544	A champion swimmer was called over...
+545	A neighborhood kid was called over... That may not be enough...
+546	Oh...|The person swam back alone... All safe, it seems...
+547	All right! Today let's hike a little farther!
+548	"Eek, so cute!|May I pet it?"
+549	... Lucky you ...|{1C00}...
+550	Today let's go jogging by the river!
+551	All right!|You did your best!|{1C00}!
+552	Today we'll practice racing!
+553	Today we'll practice swimming!
+554	Today is ball catch training!
+555	Today we'll practice ball riding!
+556	Let's work out today!|It'll be a bit tough!
+557	Can you keep up...?
+558	Today is gymnastics training!
+559	{1C00}!|Jump!
+560	One more time!
+561	...
+562	Jane
+563	Chappy
+564	Barbara
+565	Minimini
+566	Gogh
+567	Pero
+568	Riki
+569	Albert
+570	HOP
+571	Gonzales
+572	Biafra
+573	Matsukiyo
+574	Imaity
+575	Takapar
+576	Key
+577	Yoshio
+578	You did it!!|{1C00},|you're the champion!!
+579	Our splendid winner, {1C00}, receives a trophy!
+580	Please enter again next year if you like!! Bye-bye!!
+581	We have none of your pets.
+583	Treat|Groom|Advice|Leave
+584	Please come again next week.
+585	Hmm, this is...
+586	Treatment is needed.
+587	...Treating...
+588	I can't cure this one.
+589	Thank you for coming.|Please come again next week.
+590	Thank you for coming.|I'm glad your pet is well again.
+591	Take good care now.
+592	Not really... I can't find anything wrong.
+593	Okay! {1C00}, let's get you all prettied up.
+594	....................
+595	There! Sorry to keep you waiting.
+596	Oh?!|You want some advice?|Let me see...
+597	They say pets can't marry until they are 6 months old.
+598	Push your pet too hard, and it won't get enough sleep.
+599	Overeating is a problem, but so is eating too little.
+600	Grooming is great for your pet's beauty.
+601	Matchmaking may be the best way to get rare species.
+602	Pets that love being clean don't mind grooming.
+603	To stay healthy, keep everything in balance!
+604	Taking a walk feels so nice, doesn't it?
+605	Give your pet a well-balanced diet.
+606	A pet with style sure looks cool, doesn't it?
+607	Be careful not to let too much stress build up.
+608	When a pet feels unwell, you should let it rest...
+609	Use Observe now and then to check on your pet.
+610	A hike once in a while might be nice.
+611	A walk now and then might be a nice change of pace.
+612	It's fun to look up animals in the encyclopedia.
+613	Watch out for heat fatigue in summer.
+614	They say a sleeping child grows well.
+615	If your pet gets sick, have it treated right away!
+616	Clumsy pets often break bones, so be careful.
+617	Some pets may hibernate when winter comes...
+618	It's a cold.
+619	It's hay fever.
+620	It's heat fatigue.
+621	It's a cavity.
+622	It's sore muscles.
+623	It's a broken bone.
+624	It's insomnia.
+625	It's anxiety.
+626	It's mood swings.
+627	Your pet has withdrawn into itself.
+628	Your pet is overeating.
+629	Your pet refuses to eat.
+630	Your pet is in a slump.
+631	Your pet is hibernating.
+632	Appraise|Rankings|Advice|Leave
+633	Very well, let me appraise your pet.
+634	Hmmm.
+635	{1C00} is now worth {1D082D} points.
+636	It will improve in time.
+637	Keep at it, now.
+638	You have raised it well.
+639	See {1C00}'s|pedigree papers?|@2Yes@7No
+640	Generation {1D082F}|of the {1C01} line.
+641	Hmmm... This is quite a fine bloodline you have.
+642	Then I shall grant this one pedigree papers.
+643	The rankings, eh?|Let me see...
+644	Ah. Some advice, eh?|Let me think...
+645	A pet with some charm is a lovely thing.
+646	A pet should at least be able to say hello.
+647	Singing takes more stamina than you'd think.
+648	With a good ear, music is great fun.
+649	Pets that are good at hide-and-seek are clever.
+650	I suppose smart pets are good at math and such...
+651	The trick to obstacles is getting the timing right.
+652	Without stamina, you'll never win the Racing Contest!
+653	To build up stamina, running is what counts.
+654	Pets that are good at ball catch grow more dexterous.
+655	Balance is the basis of tightrope walking.
+656	They say reading makes you smarter...
+657	I think reading plenty of books is a fine thing.
+658	Pets that are good at mimicry are quite dexterous.
+659	{1C00},|see you again!
+660	Do your best.
+661	Come again.
+662	Collect|Release|Advice|Leave
+663	{1C04} is safely in our care.
+664	Please take good care of {1C00}.
+665	Is there anything else?
+666	To win the Drawing Contest, you need dexterity above all.
+667	To win the Knowledge Contest, you need smarts above all.
+668	To win the Racing Contest, your pet needs stamina too.
+669	To win the Swimming Contest, you need stamina too.
+670	If stress builds up, your pet might run away...
+671	To win contests, never neglect your daily training!
+672	It may help to have your pet in top shape before a contest.
+673	To win the Ball Catch Contest, you need very quick controls.
+674	To win the Dance Contest, you need stamina and beauty.
+675	Sometimes you have to scold your pet firmly!
+676	To win the Climbing Contest, you need stamina and dexterity.
+677	To win the Beauty Contest, you need beauty.
+678	Push your pet too hard, and it might run away.
+679	To win the Karaoke Contest, you need stamina and smarts.
+680	For the Voice Contest, personality and condition matter.
+681	To win the Ball Riding Contest, keep your balance.
+682	Only birds can enter the Flying Contest.
+683	To see a pet in our care, press the A Button at its cage.
+684	Welcome to the world of Animal Breeder 3!!|Hello! Nice to meet you.
+685	My name is Masami, and I run a pet shop.|I'm happy to meet you!
+686	Would you like to hear about|Animal Breeder 3?|@6Yes@11No
+687	For everyone playing for the first time, let me explain the world of Animal Breeder 3.
+688	In this world, you will be raising animals,
+689	and each animal has its own special traits. Use them well as you raise your pet.
+690	First, your animal has "Health", which shows how its body feels,
+691	and "Mood", which shows how its mind feels.
+692	If its Health or Mood is bad, it may get sick, so please be careful.
+693	When its Health is bad, choose "Rest" to give your animal a break.
+694	When its Mood is bad, take it for a walk or something to cheer it up.
+695	Your animal also has four abilities:
+696	Stamina, Smarts, Dexterity and Beauty.
+697	You can check these abilities with "Observe".
+698	Abilities can be raised with "Play", "Study", "Exercise" and so on.
+699	That is how you can help your animal grow.
+700	An animal that has grown up well has an advantage in contests.
+701	So do your best to help your animal grow!
+702	Win all twelve contests, and you can become a true Animal Breeder.
+703	Do your best to become a true Animal Breeder!
+704	I'll stop here for now.
+705	If you have more questions, please stop by my shop.
+706	Now, please go see my big sister to choose your pet.
+707	Over to you, Sis!
+708	My name is Aya.|Pleased to meet you...
+709	Now you will choose the pet you are going to raise.
+710	Animals will appear inside the crystal ball.
+711	Please choose one of them.
+712	The species is|"{1C02}".
+713	Is this the one you want?|@3Yes|@3No
+714	Then choose again.
+715	Now give this pet a name.
+716	Then I shall grant this pet to you.
+717	...Rom deplanda kan|@1Elquest zalkuda kan|@2Holt de ganz...
+718	Yes, I have heard.
+719	Let us begin the wedding ceremony at once.
+720	...Lugda kan holt u
+721	Gadolas marca ganz...
+722	Now! It is about to be born!
+723	How wonderful.|It's a baby|{1C02}!
+724	This newborn pet...|What will you do with it?
+725	@1Raise|@1Leave in care|@1Donate
+726	The care center is full, so they cannot take in your current pet.
+727	What will you do?|Release {1C00}|Give up new pet
+728	Then give it a name.
+729	There are too many animals. They cannot take in any more.
+730	Will you release one?
+731	|@2Yes@7No
+732	Then I shall take it to the zoo for you.
+733	It will not grow there, so go and collect it any time.
+734	If you donate it, you will no longer be able to raise it.
+735	Are you sure?
+736	@2Yes@7No
+737	Very well. I shall return it to the crystal ball.
+738	...Zalugda kan|@2Holt u gadolas|@4Marca ganz...
+739	Miss
+740	This week, the|@2Ball Catch Contest|will be held.
+741	This week, the|@2Beauty Contest|will be held.
+742	This week, the|@2Dance Contest|will be held.
+743	This week, the|@2Swimming Contest|will be held.
+744	This week, the|@2Drawing Contest|will be held.
+745	This week, the|@2Racing Contest|will be held.
+746	This week, the|@2Knowledge Contest|will be held.
+747	This week, the|@2Climbing Contest|will be held.
+748	This week, the|@2Karaoke Contest|will be held.
+749	This week, the|@2Voice Contest|will be held.
+750	This week, the|@2Ball Riding Contest|will be held.
+751	This week, the|@2Flying Contest|will be held.
+752	We hope you will all take part.
+B2.1@363	What now?
+B2.3@363	What now?
+B2.4@363	What now?

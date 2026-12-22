@@ -1,0 +1,500 @@
+1252	I'm sorry, but...
+1253	please make sure your pet is all better before you enter a contest!
+1254	See you again!
+1255	{1C00} can't enter|the Beauty Contest.
+1256	Please enter another contest!
+1257	The day has come again this year! It's time to choose the number one pet!
+1258	The winner of this Beauty Contest will receive a trophy!
+1259	Let's do our best!!|Now, let's get started!!
+1260	The current top score is {1D081A} points!
+1261	The level is really high this time. Do your best!
+1262	What kind of pose will it be?
+1263	@6"Lively"|@6"Elegant"|@6"Normal"
+1264	Is this okay?||@6Yes@11No
+1265	Now presenting|{1C00}!!
+1266	{1C00},|well done!!|Now for the score!!
+1267	Now for the results!!
+1268	Beauty Contest
+1269	Too bad.
+1270	In the Beauty Contest, pets with high Beauty do well!!
+1271	Do your best next time. See you again!
+1272	{1C00} can't enter|the Knowledge Contest.
+1273	The winner of this Knowledge Contest will receive a trophy!
+1274	You don't do anything in the Knowledge Contest. Only your pet's Smarts
+1275	will decide the result.
+1276	Let's quietly cheer for our pets.
+1277	All right, {1C00}!!|Go and do your best.
+1278	............|I'm still worried, though.
+1279	............|............|............
+1280	............|I wonder if things are going well.
+1281	Oh, you're back. How did it go? I can't wait for the results.
+1282	Knowledge Contest
+1283	Too bad. In the Knowledge Contest, pets with high Smarts do well!!
+1284	{1C00} can't enter|the Drawing Contest.
+1285	The winner of this Drawing Contest will receive a trophy!
+1286	You don't do anything in the Drawing Contest. Only your pet's abilities
+1287	Drawing Contest
+1288	Too bad. In the Drawing Contest, pets with high Dexterity do well!!
+1289	Do your best next time. See you again!
+1290	{1C00} can't enter|the Voice Contest.
+1291	The winner of this Voice Contest will receive a trophy!
+1292	Watch the meter and press the A Button with good timing.
+1293	Voice Contest
+1294	In the Voice Contest, pets with the Singing skill do well!!
+1295	Do your best next time. See you again!
+1296	{1C00} can't enter|the Ball Riding Contest.
+1297	The winner of this Ball Riding Contest will receive a trophy!
+1298	The current top time is|{1D081A}.{1D0822} seconds!
+1299	Ball Riding
+1300	In the Ball Riding Contest, pets with the Ball Ride skill do well!!
+1301	Balance with the Control Pad and tap the A Button quickly.
+1302	Dexterity went up a little.
+1303	{1C00} can't enter|the Dance Contest.
+1304	The winner of this Dance Contest will receive a trophy!
+1305	What kind of dance will it be?
+1306	Dance Contest
+1307	The Dance Contest takes Beauty and Stamina!
+1308	{1C00} can't enter|the Karaoke Contest.
+1309	The winner of this Karaoke Contest will receive a trophy!
+1310	Press the button that matches each symbol as it drifts by. Time it well!
+1311	Karaoke Contest
+1312	In the Karaoke Contest, pets with Stamina and Smarts do well.
+1313	{1C00} can't enter|the Ball Catch Contest.
+1314	The winner of this Ball Catch Contest will receive a trophy!
+1315	Ball Catch
+1316	In the Ball Catch Contest, pets with the Fetch skill do well!!
+1317	{1C00} can't enter|the Climbing Contest.
+1318	The winner of this Climbing Contest will receive a trophy!
+1319	Climbing Contest
+1320	In the Climbing Contest, pets with Stamina and Dexterity do well.
+1321	{1C00} can't enter|the Swimming Contest.
+1322	The winner of this Swimming Contest will receive a trophy!
+1323	The current top time is|{1D081A}.{1D0822} seconds!
+1324	Swimming Contest
+1325	In the Swimming Contest, the Swimming and Webbed skills help!!
+1326	Stamina went up a little.
+1327	{1C00} can't enter|the Racing Contest.
+1328	The winner of this Racing Contest will receive a trophy!
+1329	Racing Contest
+1330	In the Racing Contest, pets with the Dash skill do well!!
+1331	{1C00} can't enter|the Flying Contest.
+1332	The winner of this Flying Contest will receive a trophy!
+1333	Flying Contest
+1334	In the Flying Contest, pets with high Stamina do well.
+1335	|Searching...
+1544	Do you still need something?
+1545	No, nothing really.
+1546	Sorry, but I'm busy.
+1547	Sorry, I'll go now. See you!
+1548	I'm going now.
+1549	You still have questions? My girlfriend is here.
+1550	Three's a crowd, so could you go home?
+1551	Sorry, I'm in the way.
+1552	I'll go.
+1553	What's the matter? Is there something else?
+1554	Nothing, really. I just...
+1555	I have a guest right now, so another time.
+1556	Bye-bye!
+1557	How are you doing?!
+1558	It's been a while!
+1559	Hey, have you heard?
+1560	Heard what?
+1561	If you have a homunculus, you'll do well in the next contest!
+1562	Really?|But I don't have
+1563	that kind of pet.
+1564	that kind of pet.
+1565	Oh, that's too bad.
+1566	If you hear anything like that again, tell me.
+1567	Sure, I'll tell you.|Okay, goodbye!
+1568	Do you need something?
+1569	It's about what you told me the other day.
+1570	That was a lie, wasn't it?
+1571	That was a lie, wasn't it?
+1572	Uh-oh, you found out. Sorry, I didn't mean any harm.
+1573	I was just about to go out and try to catch one!
+1574	Honestly!
+1575	Honestly!
+1576	My bad! My bad!|I apologize.|I'm really sorry!
+1577	I'll tell you something interesting to make up for it.
+1578	Is it true? If you lie to me again, I won't play with you.
+1579	Don't worry! This time it's really true.
+1580	Okay, I believe you.
+1581	Okay, I believe you.
+1582	So what is it?
+1583	Well, they say it's good to have the appraiser look at your pet.
+1584	That man always gets it right.
+1585	Wow, really?
+1586	He's a bit of a crank, though.
+1587	Oh, I didn't know that.
+1588	So praise him when you see him. It will make him happy.
+1589	Maybe he'll tell me something useful.
+1590	How should I praise him?
+1591	I don't know that much.
+1592	I see. Thanks!|Well, I'm going now.
+1593	I'll come again.|Bye-bye!
+1594	Bye-bye!
+1595	Hey, how are you?!
+1596	Is it going well with your pet?
+1597	Yeah, I'd say it's going well.
+1598	They say there will be a new contest.
+1599	Really?|What kind of contest?
+1600	A Big Eater Contest!
+1601	A Big Eater Contest?
+1602	You just feed your pet
+1603	as much food as you can, and you win!
+1604	Huh, that's weird. If I did that, my pet would get fat.
+1605	But it's so easy!
+1606	About what you told me the other day...
+1607	Uh-oh, you found out! I didn't mean any harm.
+1608	I almost turned my pet
+1609	into a pig!|You shouldn't lie!!
+1610	into a pig!|You shouldn't lie!!
+1611	Sorry!|I apologize.
+1612	I'm really sorry! I'll tell you something interesting to make up for it.
+1613	Really? If you lie to me again, I won't play with you.
+1614	Okay, I believe you.
+1615	Okay, I believe you.
+1616	So, what is it?
+1617	Well, you know the lady who tells fortunes?
+1618	She's pretty, and she's good at telling fortunes,
+1619	but she does a weird dance.
+1620	What kind of dance?
+1621	They say it's an African dance. Maybe she likes folk music?
+1622	Wow, I didn't know that. Thanks!
+1623	Well, I'm going now.|I'll come again.|Bye-bye!
+1624	How are you?!
+1625	They say there will be an appraisal contest.
+1626	Really? What kind of appraisal?
+1627	You compete over the price of your pet.
+1628	The price?
+1629	Yeah, the pet with the highest price wins.
+1630	Wow, really? But they can't be worth that much, can they?
+1631	But if you win it, you'll have an edge in the other contests.
+1632	Really?|Maybe I'll give it a try.
+1633	Well, I'm going now. If you hear anything like that again, tell me.
+1634	What is it?
+1635	What you told me the other day was just a rumor.
+1636	What?! Really?!|I totally believed it!
+1637	I almost traded my pet for a more expensive one!
+1638	You shouldn't lie!!
+1639	You shouldn't lie!!
+1640	I already traded mine.
+1641	You traded your pet?
+1642	Now I have to start all over raising it.
+1643	Now I have to start all over raising it.
+1644	Oh, well. Anyway, I'll tell you
+1645	something interesting.
+1646	Really?|What is it?!
+1647	It's not a rumor, is it?
+1648	It's not a rumor, is it?
+1649	Well, you know the appraiser?
+1650	That man has a strange hobby.
+1651	What kind of hobby?
+1652	You know that appraisal contest show on TV?
+1653	They say he looks just like the man on that show.
+1654	So he tapes it and copies
+1655	the way the man talks and moves.
+1656	Wow, I didn't know that.
+1657	So praise him when you see him. Tell him they look alike!
+1658	That will make him happy. Maybe he'll tell you something useful.
+1659	I see. Thanks!|Well, I'm going now.
+1660	Good to see you!|Do you want to play?
+1661	Sure!
+1662	So how is your pet?
+1663	My pet? It's hard work, raising a pet.
+1664	Not really. The more you care for it, the better it gets.
+1665	Not really. The more you care for it, the better it gets.
+1666	Hmm, I wonder.
+1667	Sure it is! If you don't do that, you can't win any contests,
+1668	Sure it is! If you don't do that, you can't win any contests,
+1669	and then you can't earn the honor
+1670	of being a Top Breeder.
+1671	of being a Top Breeder.
+1672	So I have to do my best!
+1673	I'll come and play again.
+1674	I'll come and play again.
+1675	Yeah!|Let's play again.
+1676	What's the matter?
+1677	I came to play again!
+1678	Okay.|See you later!
+1679	My pet is doing fine. Raising it is going well.
+1680	I see. The more you care for it, the better it gets.
+1681	That's right.
+1682	That's right. That way
+1683	That's right. That way
+1684	you can win the contests,
+1685	and then you earn the honor of being a Top Breeder!
+1686	My pet is doing fine, but it got a little fat.
+1687	I see. Maybe you feed it too much. Overeating isn't good.
+1688	That's right. If it gets too fat,
+1689	That's right. If it gets too fat,
+1690	it can't win any contests,
+1691	and then you can't earn the honor of being a Top Breeder.
+1692	Welcome!|Come on in.
+1693	Thanks!|So how is your pet?
+1694	My pet is doing fine. I have it lifting weights now.
+1695	Oh, really?
+1696	If you overdo it, though, your pet will get hurt.
+1697	Yeah, I have to keep it reasonable.
+1698	That's right. If it gets hurt, it can't win any contests,
+1699	Hello!|What is it today?
+1700	I came to play again!
+1701	Sorry! I'm busy right now, so come another time.
+1702	River ahead.|No swimming.
+1703	Forest ahead.|Beware of creeps.
+1704	Grassland ahead.|No peeing outdoors.
+1705	Sea ahead.|Beware of sharks.
+1706	Mountain ahead.|Beware of landslides.
+1707	It's dangerous right now, so you can't go in.
+1708	The water is high right now, so you can't go in.
+1709	......
+1710	Rocks are falling right now, so you can't go in.
+1711	You'll be able to go in soon. Please wait a little longer.
+1712	There seems to be no contest this week.
+1713	This week's contest seems to be over.
+1714	You can't enter the contest yet.
+1715	A rock is in the way. You can't go any farther.
+1716	@5Event cleared!
+1717	@4Animals complete!
+1718	Just one more, and you will have every animal!
+1719	After this ending, go to the park. The last one will be waiting there.
+1720	You did so well to collect this many animals.
+1721	Just one more animal to go!
+1722	@4Contests complete!
+1723	@2Secret contests complete!
+1724	@5Thank you|@4for playing.|@4Let's continue!
+1725	Healthy
+1726	Cold
+1727	Hay Fever
+1728	Heat Fatigue
+1729	Cavity
+1730	Sore Muscles
+1731	Broken Bone
+1732	Insomnia
+1733	Anxiety
+1734	Mood Swings
+1735	Withdrawn
+1736	Overeating
+1737	Not Eating
+1738	Slump
+1739	Hibernating
+1740	Cynical
+1741	Lonely
+1742	Timid
+1743	Wimpy
+1744	Crybaby
+1745	Underhanded
+1746	Sly
+1747	Greedy
+1748	Bashful
+1749	Sensitive
+1750	Cowardly
+1751	Stingy
+1752	Shrewd
+1753	Clingy
+1754	Vain
+1755	Easygoing
+1756	Petty
+1757	Friendly
+1758	Playful
+1759	Funny
+1760	Quiet
+1761	Honest
+1762	Kind
+1763	Mischievous
+1764	Hot-Blooded
+1765	Slow-Witted
+1766	Sincere
+1767	Gentle
+1768	Cheerful
+1769	Liar
+1770	Fickle
+1771	Stubborn
+1772	Naughty
+1773	Bold
+1774	High-Handed
+1775	Fastidious
+1776	Mean
+1777	Careless
+1778	Hot-Tempered
+1779	Arrogant
+1780	Blockhead
+1781	Cranky
+1782	Selfish
+1783	Contrary
+1784	Cold
+1785	Gloomy
+1786	Hardheaded
+1787	Narcissist
+1788	Ferocious
+1789	Error
+1790	Voice Contest|trophy
+1791	Ball Riding Contest|trophy
+1792	Knowledge Contest|trophy
+1793	Drawing Contest|trophy
+1794	Climbing Contest|trophy
+1795	Karaoke Contest|trophy
+1796	Ball Catch Contest|trophy
+1797	Swimming Contest|trophy
+1798	Beauty Contest|trophy
+1799	Racing Contest|trophy
+1800	Flying Contest|trophy
+1801	Dance Contest|trophy
+1802	You haven't won this trophy yet.
+1803	Watch the contest ending again?
+1804	@2Yes|@2No
+1805	How will you connect?|@3Link cable|@3Infrared
+1806	Connect the link cable and choose "Matchmaking" on the other Game Boy too.
+1807	The other Game Boy was not found.
+1808	Please start over from the beginning.
+1809	Now choose the pet to take to the matchmaking.
+1810	There is no saved pet, so matchmaking is not possible.
+1811	I will let the other one know.
+1812	This one is not 6 months old yet, so it cannot join in.
+1813	Very well. I shall check on the other one.
+1814	It seems there was no good match this time.
+1815	Then let me search for a partner...
+1816	Hm?! This one is... I found one! A perfect match for your pet!
+1817	Meet this one?|@3Yes|@3No
+1818	...Matchmaking...
+1819	"On this auspicious day, we..."
+1820	"Hey! You've already started!"
+1821	"Mihoko?! What are you doing here?"
+1822	"Hee hee hee...|I came to hang out!"
+1823	"Honestly...|This is an important..."
+1824	"Now, now. Look, this one's pretty nice!"
+1825	Why not get married?
+1826	Yes|No
+1827	"Hooray! It's settled!"
+1828	"Aya, I'll leave the rest to you!"
+1829	The connection to the other Game Boy was lost.
+1830	Please check that the link cable is connected properly.
+1831	That's too bad...
+1832	But please give lots of love to the pet you are raising now!
+1833	See you again!!
+1834	Very well. Then use the commands
+1835	to choose "Send" or "Receive".
+1836	Not the same as your partner!|@5Send|@5Receive|@5Quit
+1837	Sending failed.|What will you do?|@4Send again|@4Quit
+1838	Sent!|Choose a command.|@4Receive|@4Quit
+1839	Receiving failed.|What will you do?|@4Receive again|@4Quit
+1840	Received!
+1841	Received!|Choose a command.|@4Send|@4Quit
+1842	Sent!
+1843	You have no pets that can be traded.
+1844	You can only trade pets you have left in the zoo's care.
+1845	Please come back when you have a pet in care.
+1846	Here you can trade the pets you have left in the zoo's care.
+1847	Please choose "Trade" on the other Game Boy too.
+1848	Connect the link cable and press the A Button. Press the B Button to cancel.
+1849	Now, please choose a pet.
+1850	Is {1C00} okay?|@3Yes|@3No
+1851	This pet will be offered for trade.
+1852	Then let me search for a partner...
+1853	Trade for this one?|@3Yes|@3No
+1854	The trade is not possible.
+1855	The pet you offered stays in the zoo's care,
+1856	so you can collect it any time.
+1857	It seems your partner declined this time.
+1858	The connection failed. Please start over from the beginning.
+1859	The data checksum
+1860	The packet checksum
+1861	The connection failed.
+1862	Receive again?|@3Yes|@3No
+1863	Now please give your new pet a name.
+1864	The pet you received will be left in the zoo's care.
+1865	It will not grow there, so please collect it any time.
+1866	Be sure to save before you turn off the power.
+1867	Please choose "Trade" on the other Game Boy too, and
+1868	then choose "Infrared".
+1869	Now, please choose the pet to trade.
+2748	{1C00}|went into hibernation.
+2749	{1C00}
+2750	has sore muscles.
+2751	broke a bone.
+2752	has become withdrawn.
+2753	is having mood swings.
+2754	{1C00}|has developed anxiety.
+2755	caught a cold.
+2756	has hay fever.
+2757	has heat fatigue.
+2758	has a cavity.
+2759	has insomnia.
+2760	fell into a slump.
+2761	{1C00} hasn't had|much energy lately...|Could it be old age...?
+2762	Oh?|Someone seems to be hungry.
+2763	{1C00}|got over the cold.
+2764	{1C00}|got over the heat fatigue.
+2765	{1C00}|has no more sore muscles.
+2766	{1C00}'s|broken bone has healed.
+2767	{1C00}|got over the insomnia.
+2768	{1C00}|got over the anxiety.
+2769	{1C00}|got over the mood swings.
+2770	{1C00}|is not withdrawn anymore.
+2771	{1C00}|pulled out of the slump.
+2772	Huh?... {1C00}?|What's wrong?!
+2773	In month {1D082D}, week {1D082E}, a full life came to its end in eternal sleep...
+2774	I won't forget...|I'll never forget you, {1C00}...
+2775	It was so sudden...|An angel took {1C00} and
+2776	flew off into the sky.
+2777	Forgive me, {1C00}...|Because of me, you....
+2778	You have no pets in the zoo's care,
+2779	so please choose a new pet at my big sister's place.
+2780	It can't be helped. Choose one from the crystal ball.
+2781	Please choose the next pet you will raise.
+2783	the skill "Shake"!
+2784	the skill "Lie Down"!
+2785	the skill "Shopping"!
+2786	the skill "Greeting"!
+2787	the skill "Repent"!
+2788	the skill "Fake Nap"!
+2789	the skill "Play Dead"!
+2790	the skill "Run Away"!
+2791	the skill "Dash"!
+2792	the skill "Jump"!
+2793	the skill "Flip"!
+2794	the skill "Fly"!
+2795	the skill "Swimming"!
+2796	the skill "Climbing"!
+2797	the skill "Ball Ride"!
+2798	the skill "Fetch"!
+2799	the skill "Fighting"!
+2800	the skill "Strong"!
+2801	the skill "Mighty"!
+2802	the skill "Pose"!
+2803	the skill "Drawing"!
+2804	the skill "Style"!
+2805	the skill "Good Ear"!
+2806	the skill "Singing"!
+2807	the skill "Dancing"!
+2808	the skill "Balance"!
+2809	the skill "Diligent"!
+2810	the skill "Tough"!
+2811	the skill "Frail"!
+2812	the skill "Cute"!
+2813	the skill "Handy"!
+2814	the skill "Clumsy"!
+2815	the skill "Forgetful"!
+2816	the skill "Big Eater"!
+2817	the skill "Nibbler"!
+2818	the skill "Surly"!
+2819	the skill "Carefree"!
+2820	the skill "Tidy"!
+2821	the skill "Charming"!
+2822	the skill "No Baths"!
+2823	the skill "Morals"!
+2824	the skill "Insight"!
+2825	the skill "Memory"!
+2826	the skill "Math"!
+2827	the skill "Direction"!
+2828	the skill "Shedding"!
+2829	the skill "Hibernate"!
+2830	the skill "Webbed"!
+2831	But {1C00}|got married less than
+2832	6 months ago, so it can't marry again yet.
+2833	But it's still too early for {1C00} to marry.
+B13.13@2749	{1C00}|has learned
+B13.13@2782	<none>
+1336	<none>
+2834	{1D082D}, {1D082E}
+B2.0@0093	           

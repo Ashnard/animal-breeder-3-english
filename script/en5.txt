@@ -1,0 +1,260 @@
+2488	South and West Africa
+2489	Madagascar
+2490	Hokkaido
+2491	Central Asia, India, Malaya, Russia
+2492	Europe to Asia
+2493	From Akita, Japan
+2494	Northeast South America
+2495	Southern South America
+2496	Southeast Asia
+2497	Shores of Australia, America, etc.
+2498	Africa
+2499	East Siberia to Vietnam, Taiwan, Japan
+2500	Plains of North America, Russia, etc.
+2501	The Americas
+2502	Central and South America
+2503	Atlantic, Mediterranean, Azores
+2504	Nearly all but Oceania
+2505	Shores of North America, North Russia
+2506	Europe, Africa, Asia
+2507	Central to South Africa
+2508	Tropical Asia
+2509	India
+2510	Southeast Australia
+2511	North Africa to tropical Asia
+2512	China, India, Nepal, etc.
+2513	Northern Hemisphere, Africa
+2514	North America, Europe, Asia
+2515	Western U.S., East Siberia
+2516	Australia, Tasmania
+2517	N. America, Ireland, Asia, Japan
+2518	From Central and South America
+2519	North Pacific
+2520	Central Asia to Middle East
+2521	North Sumatra to Borneo
+2522	Nearly everywhere
+2523	Africa, India, Middle East, China
+2524	Australia
+2525	Africa, Arabia to Northwest India
+2526	Southeast Asia, South America
+2527	Eurasia, South Africa, Americas
+2528	Europe, Asia
+2529	Australia, New Guinea
+2530	Southern N. America, north S. America
+2531	Hokkaido, S. Kurils, Sakhalin
+2532	Worldwide, except Australia
+2533	North America
+2534	Around North America, Eurasia
+2535	North America, Southeast Asia
+2536	Mountains of Alaska, North Russia
+2537	Eastern Australia
+2538	North America
+2539	West Africa
+2540	Russia to Tataria
+2541	Arctic and Antarctic Oceans
+2542	Nearly all seas
+2543	From Tibet
+2544	Americas, Eurasia, NW Africa
+2545	Central to southern Africa
+2546	From Japan
+2547	Asia, except South Asia
+2548	North and Northeast Africa
+2549	Greenland, Alaska
+2550	All seas
+2551	Africa, East Europe, South Asia
+2552	All over the world
+2553	Spain, Italy, Pyrenees
+2554	Mountains of northern N. America
+2555	North Atlantic, Arctic Ocean
+2556	Mountains of western N. America
+2557	The Americas
+2558	Africa, India, China, SE Asia
+2559	Tasmania
+2560	From Britain
+2561	East Asia to Indochina
+2562	Africa, Middle East
+2563	South America
+2564	West to Central Africa
+2565	Northern North America
+2566	Australia, Southeast Asia
+2567	Asia, North America, Europe
+2568	Madagascar, Central to West Africa
+2569	Around the Arctic
+2570	Southern Africa
+2571	India, Nepal, China, etc.
+2572	East and southern Africa
+2573	Cold waters of the north
+2574	North Africa
+2575	Around the Andes
+2576	All lands but Australia and the poles
+2577	Plains of North America
+2578	Around Sulawesi
+2579	Europe, South Africa, Eurasia
+2580	Africa, Asia, Europe
+2581	Australia, Tasmania, New Guinea
+2582	Southwest China
+2583	Pacific, Atlantic, Indian Oceans
+2584	Deserts of Africa
+2585	From America
+2586	Central to S. Africa, South Asia
+2587	Malaya, the Philippines
+2588	Deserts of N. Africa, Arabia
+2589	Europe, except Scandinavia
+2590	New Guinea, Australia, Tasmania
+2591	Plains of Middle East, Mongolia
+2592	Central North America
+2593	East Africa
+2594	Americas, Eurasia, NW Africa
+2595	Around the North Pole
+2596	The Arctic
+2597	Britain, Ireland
+2598	North and Central-East India
+2599	Forests of Central America
+2600	Eurasia, the Americas
+2601	Mongolia, Siberia, Tibet
+2602	N. America, Europe, Northwest Asia
+2603	Polar to tropical seas
+2604	Southeast to South Asia
+2605	Corsica, Sardinia
+2606	Mongolia, Xinjiang
+2607	Mainly SE to South Asia
+2608	Africa, Asia, Americas
+2609	Europe, Asia, Africa
+2610	Americas, Eurasia, Africa
+2611	Scandinavia to Japan
+2612	Altai, Hindu Kush, Himalayas
+2613	From Yorkshire, Britain
+2614	South Africa
+2615	South of the Sahara, NW India
+2616	Shores of the North Pacific
+2617	Sahara to South Africa
+2618	Central to South America
+2619	South China to Himalayas
+2620	North America, Eurasia
+2621	Forests of central N. America
+2622	Europe, Asia
+2623	North America, Europe, Asia
+2624	North America
+2625	Egypt
+2626	South Africa
+2627	South of N. America to S. America
+2628	Europe, Asia, North America
+2629	Asia, Africa, Europe, North America
+2630	North America, South America
+2631	South Asia, Africa
+2632	Central Europe
+2633	N. America to parts of S. America
+2634	Argentina
+2635	Southern Australia
+2636	Shores of the North Pacific
+2637	South America
+2638	Europe, Southwest Asia
+2639	Korea, China, Indonesia
+2640	Patagonia, South America
+2641	Africa, Asia, Europe
+2642	North China, Japan
+2643	Britain, Germany, etc.
+2644	Eurasia, Africa
+2645	Europe, North America
+2646	Australia
+2647	Southern Africa
+2648	North America, Egypt
+2649	Europe
+2650	Europe, N. America, Asia, Africa
+2651	Nebraska, U.S.A.
+2652	South Dakota, U.S.A.
+2653	West Indies, N. America, Africa, etc.
+2654	Japan, except Hokkaido and islands
+2655	All but the tropics and Antarctica
+2656	South America, Atlantic, Antarctica
+2657	India, Sri Lanka
+2658	Indonesia
+2659	All over the Northern Hemisphere
+2660	All over Japan
+2661	Southern New Zealand
+2662	Russia, China
+2663	Australia, South Pacific islands
+2664	Antarctica
+2665	Warm parts of Eurasia, America, etc.
+2666	Eurasia, North America
+2667	Southeast Australia
+2668	Central Africa
+2669	S. Eurasia, north of S. America, Africa
+2670	From Central America
+2671	Hokkaido to Sakhalin, Manchuria
+2672	Tropical South America
+2673	The Arctic and just south of it
+2674	South to East Asia
+2675	Tundra around the North Pole
+2676	Nearly all but the poles
+2677	Africa, Arabia, Syria
+2678	Hokkaido, East Siberia, China
+2679	East Siberia, Mongolia, China
+2680	North Ussuri, China, Korea
+2681	India, Sumatra, Sri Lanka, Cambodia
+2682	Tundra around the Arctic
+2683	Europe, Oceania, Africa, etc.
+2684	Tropical and temperate areas
+2685	Europe, Africa, China
+2686	Okinawa
+2687	Midwest South America
+2688	Lord Howe Island, Australia
+2689	Northern Eurasia
+2690	Madagascar
+2691	New Zealand
+2692	North Atlantic
+2693	Southeast North America
+2694	Fossils found in Bavaria, Germany
+2695	India
+2696	Laysan Island, Hawaii
+2697	Japan, except Hokkaido
+2698	Galapagos Islands
+2699	Madagascar, Africa, India, Arabia
+2700	Central to South America
+2701	Amazon River, Guiana
+2702	East Andes, Amazon, Guiana
+2703	South America, West India
+2704	Pacific islands
+2705	Nile River, Seychelles, Africa, etc.
+2706	U.S.A.
+2707	Southeast Asia, Sahara
+2708	Amami Oshima, Okinawa
+2709	Southeast North America
+2710	Santa Cruz, Santa Fe, South Plaza
+2711	Southern North America
+2712	Central and East Asia, Japan, Taiwan
+2713	China, shores of Russia, W. Japan
+2714	Yugoslavia, Austria, Italy
+2715	Kanto to West Japan
+2716	Once lived all over the world
+2717	Matsushima, Sado to Kyushu, Korea
+2718	South to West Australia
+2719	Nearly all seas south of Hokkaido
+2720	East China Sea, Indian and W. Pacific
+2721	Shores of Korea, Japan, East China Sea
+2722	Sea of Japan south of Akita
+2723	East Indian and West Pacific Oceans
+2724	Kanto and west, Korea, etc.
+2725	Tropical Pacific and Indian Oceans
+2726	All over Japan, East China Sea
+2727	Nearly all seas
+2728	Shores of Japan, China Seas
+2729	Nearly all open seas
+2730	Much of the Northern Hemisphere
+2731	Pacific and Indian Oceans
+2732	East China Sea to Japan
+2733	East China Sea to Japan, Philippines
+2734	West Pacific and Indian Oceans
+2735	South Japan, East China Sea
+2736	West Pacific and Indian Oceans
+2737	Tropical Indian and Pacific Oceans
+2738	All over the North Pacific
+2739	All warm and tropical seas
+2740	From Japan
+2741	From China
+2742	From North Europe
+2743	Unknown
+2744	Seen in Europe, East Asia, etc.
+2745	From Greece
+2746	From Egypt
+2747	From Britain

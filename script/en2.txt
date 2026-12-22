@@ -1,0 +1,499 @@
+753	Well now, what brings you here today?
+754	Care to join in?|Gateball is fun!
+755	Gateball sure is fun!
+756	Huh?|The door is locked...
+757	Would you like to see the|event ending again?|@6Yes@11No
+758	Look at the pets in care?|@3Yes|@3No
+759	Come back after you win a contest.
+760	Do your best in the contest!
+761	I won't lose to you in the contest!
+762	Go easy on me in the contest.
+763	Welcome!
+764	Oh! What a cute pet!|What's its name?
+765	I see, it's called|{1C00}!
+766	Is this your first time at my shop?
+767	Then let me explain.
+768	Here at the shop, we treat and groom pets,
+769	and give you advice on raising them.
+770	If you ever need help, come see me any time!
+771	Oh, hello!|Is {1C00} doing well?
+772	Hello.|Please take your time.
+773	Welcome!|What can I do for you today?
+774	Welcome.
+775	Oh, a cute pet.|Its name?|{1C00}, is it?
+776	Is this your first time here?
+777	Then let me explain.
+778	Here I appraise pets and rank all the pets in this town.
+779	I also give advice on appraisals.
+780	If you ever need help, come see me any time.
+781	Ah, hello.|Is {1C00} doing well?
+782	Hello.|Take your time.
+783	Welcome.|What is it today?
+784	Oh! What a cute pet!|Its name?|{1C00}, is it?
+785	Is this your first time at the zoo? Then let me explain.
+786	At the zoo, you can leave animals in our care, visit them,
+787	and get advice about animals.
+788	If you ever need help, come see me any time.
+789	Hello.|Is {1C00} doing well?
+790	Hello.|Please take your time.
+791	Welcome!|What can I do for you today?
+792	Oh, it's been a while!|Do you need something?
+793	No, I just came because I wanted to see you, miss.
+794	Oh, is that so?
+795	By the way, I just met your aunt in the park.
+796	She said she needs you for something.
+797	Oh, really?
+798	I wonder what it is.|Was she in a hurry?
+799	Well, she did seem to be in a hurry.
+800	I see.
+801	I'll go and see her.|Goodbye!
+802	Come again!
+803	Oh, welcome!|Hello.
+804	What's the matter?
+805	Hello!
+806	Um, my auntie asked me to run an errand.
+807	What did she ask you for?
+808	She asked me to get some rabbit food.
+809	Oh, is that so?
+810	Rabbit food, then.|How much do you need?
+811	Oh! I forgot to ask!
+812	Well, let's see...
+813	One bag should do. That will last for a while.
+814	You're right. That should be plenty.
+815	Here, give this to your aunt.
+816	I will.|Thank you very much!
+817	Well, I'll be going.
+818	Come back any time you need something.
+819	Goodbye!
+820	Thank you very much.
+821	What is it?
+822	Hello. May I ask you something?
+823	When is the rabbit appraisal day?
+824	Rabbits?|The appraisal day has not been decided yet.
+825	I see.
+826	When it is decided, I will put up a notice.
+827	All right.|Well, I'll be going.
+828	Yes, goodbye.
+829	Goodbye!
+830	Do you need something?
+831	I brought a delivery for you.
+832	A delivery?|Who is it from?
+833	It's from my auntie. She asked me to bring you some sweets.
+834	Sweets, you say?
+835	But did I do anything for your aunt to thank me for?
+836	She said that you told her fortune.
+837	Did I? Now that you mention it, I believe I did.
+838	She said it came true exactly, so she sent these sweets as thanks.
+839	Ho ho ho! Well, my fortunes are never wrong, you know.
+840	Tell my fortune next time, please!
+841	Tell my fortune next time, please!
+842	When I have time. I am quite busy, you know.
+843	Please do!|Well, I'll be going.
+844	Give my regards to your aunt.
+845	No, nothing really.|Goodbye!
+846	If you want your fortune told, come back later.
+847	I'm busy right now.
+848	What's the matter?
+849	My auntie asked me to come here.
+850	I want to ask about her rabbit.
+851	What about it?
+852	My auntie's rabbit seems to be sick.
+853	Please tell me how to make it better.
+854	What's wrong with it?
+855	She says it doesn't have much energy.
+856	I see. Well, there are all kinds of sicknesses.
+857	Maybe it has some stress built up.
+858	You think so?
+859	Let it exercise somewhere with a bit more space.
+860	Okay, I understand.
+861	Thank you, mister!|I'll tell my auntie.
+862	I'll take a look at it myself sometime.
+863	Okay, thank you very much! Goodbye!
+864	Hello!
+865	Do you need something?
+866	I have a message from my auntie.
+867	What does she say?
+868	Well, she said she'd like to play gateball with you.
+869	Gateball? Come to think of it, I haven't played in ages.
+870	If you'll play, please tell me what day you're free.
+871	Well, I'm always free! Tell your aunt I'd be glad to.
+872	Gateball practice is on Mondays and Thursdays.
+873	I see. Then tell her we'll play on Thursday.
+874	All right.|By the way, this may be a strange question...
+875	Are you and my auntie going out?
+876	Ha ha! No, no. We're not going out, but we do get along.
+877	You could say we're tea-time friends.
+878	Oh, I see.|Well, I'll be going.
+879	Tell your aunt I'm looking forward to it.
+880	Mister, may I ask you something?
+881	What is it?
+882	When do you have gateball practice?
+883	Practice days?|We play every week,
+884	on Mondays and Thursdays.
+885	I see.|Thank you very much.
+886	Don't mention it.|So, are you going to play?
+887	No, not me.|My auntie will.
+888	Is that so? I was sure it was going to be you.
+889	You should give it a try, though. It's fun.
+890	Okay, I'll come and play sometime.
+891	Yes, please do.
+892	Well, I'll be going.|Goodbye!
+893	All right, goodbye.
+894	Excuse me, mister. Is the lady at the pet shop in?
+895	I think so. I saw her sweeping out front just now.
+896	I see. Thank you, mister. Please excuse me.
+897	No trouble at all.
+898	Excuse me, mister. Do you know where the zookeeper is?
+899	Yes, probably at the animal care center.
+900	I saw him go inside just a moment ago.
+901	I see. Thank you, mister. Please excuse me.
+902	Excuse me, mister.
+903	Do you know where the gateball player is?
+904	Yes, probably somewhere around here.
+905	I saw him playing on his own a moment ago.
+906	Excuse me, miss. What kind of person is the appraiser?
+907	Hmm, that's a hard question. To be honest, he's a crank.
+908	I saw him mumbling to himself just now.
+909	I see. Thank you, miss. Please excuse me.
+910	You're very welcome.
+911	Excuse me, mister. Is the man at the mountain hut single?
+912	Oh? Why do you ask?
+913	It looks like he's going out with my auntie.
+914	Is he? Well, don't worry. He is a good man.
+915	You're very welcome.
+916	You still have questions? I've told you all I know.
+917	.......
+918	Do you need something?
+919	You still have questions? I've told you all I know.
+920	Do you need something?
+921	So you came to see me!
+922	A friend told me something. I wonder if it's true.
+923	What did you hear?
+924	That if you have a homunculus, you'll do well in the next contest.
+925	Ah ha ha!|That's not true at all.
+926	But it is! The zookeeper said so himself.
+927	Is that really true?
+928	Yes, it is.
+929	That liar! Just you wait until I see him again!!
+930	Now, now, no fighting.
+931	I won't do that.
+932	I won't do that.
+933	Well, I'm going now, Auntie. Bye-bye!
+934	I heard they've picked a name for the new contest.
+935	And what is the name?
+936	The Big Eater Contest!
+937	Ah ha ha ha!|That's not true. There's no such contest.
+938	But it is! The lady who hosts the contests said so.
+939	Oh, really!
+940	Oh, really?
+941	So it was a lie.
+942	Yes, that's right.
+943	By the way, a friend told me something. I wonder if it's true.
+944	They say there's a pet appraisal contest.
+945	And if your pet gets a high price there, you'll do well in the next contest.
+946	Ah ha ha!|You believed that story?
+947	But it's true! The appraiser said so himself.
+948	He told me that false rumors like that are going around all over town.
+949	Is that really true?!
+950	I see. My friend must have believed a rumor!
+951	That's right.
+952	I'll explain it next time we meet. Well, I'm going now, Auntie.
+953	Bye-bye!
+954	Oh, what's the matter? Are you looking for something?
+955	Take a good look around the zoo.
+956	I think you'll find some information.
+957	Try going to the park. I think you'll find animals there.
+958	Try going to the forest. I think you'll find animals there.
+959	Try going to the river. I think you'll find animals there.
+960	Try going to the grassland. I think you'll find animals there.
+961	Try going to the sea. I think you'll find animals there.
+962	Try going to the mountain. I think you'll find animals there.
+963	Beasts of prey mainly eat meat.
+964	You can marry your pet to another animal.
+965	First, try going to the park.
+966	Large animals mainly eat rice.
+967	The forest has forest animals. Let's go to the forest.
+968	Ground birds mainly eat grass.
+969	The river has river animals. Let's look by the river.
+970	Small animals mainly eat bugs.
+971	The grassland has grassland animals. Let's look there.
+972	The birds here mainly eat fish.
+973	There are many kinds of fish in the sea. Can you find them?
+974	Aquatic creatures mainly eat microbes.
+975	The mountain has mountain animals. Let's look there.
+976	I have nothing more to tell you.
+977	I'm busy right now......
+978	I'm busy right now......
+979	You want to go in?|Do you have a permit?
+980	You can't go in without one.
+981	Bring me your permit.
+982	You may go in.
+983	Take care!
+984	Oh, what's the matter?
+985	You want to know about the permit?
+986	I think the lady at the pet shop knows about it.
+987	Did you find out about the permit?
+988	The permit?
+989	Why don't you try the animal care center at the zoo?
+990	I'm pretty sure you can get one there.
+991	You need a permit?
+992	Here you are. With this, you can go to the mountain.
+993	Error: flag set wrongly
+994	Would you run an errand for me?
+995	Sure, okay!
+996	Please buy some rabbit food at the pet shop.
+997	I didn't know you had a rabbit, Auntie.
+998	Oh, yes. Raising pets is all the rage these days.
+999	It sure is. Will you enter the contests too, Auntie?
+1000	Well, I'm not sure yet.
+1001	I'm going to enter!
+1002	I'm going to enter!
+1003	What kind of pet are you raising?
+1004	Hee hee! It's a secret.
+1005	Oh, do tell me!
+1006	I'll tell you next time.
+1007	Oh, all right. Now, off you go.
+1008	Okay, I've got it.|Rabbit food, right?
+1009	I'm counting on you!!
+1010	I'm off!
+1011	Take care on your way.
+1012	Would you go to the zoo for me?
+1013	You see, my rabbit seems to be sick.
+1014	Please ask the zookeeper how to make it better.
+1015	What's wrong with it?
+1016	It just doesn't have much energy.
+1017	I see.|Okay, I've got it.
+1018	I'll ask about your sick rabbit.
+1019	Would you go and ask something at the park?
+1020	What should I ask?
+1021	Well, you see, it's about gateball.
+1022	Would you ask what days they practice?
+1023	Wow, you play gateball, Auntie?
+1024	Only a little.|Now, hurry along.
+1025	Okay, I've got it.
+1026	Take these sweets to the fortune-teller for me.
+1027	Why?
+1028	Well, she told my fortune once before.
+1029	And would you believe it, it all came true.
+1030	Wow, is she really that good?
+1031	She certainly is! Now, enough talk. Hurry along.
+1032	Okay, I've got it.|I just give her these, right?
+1033	Would you run a little errand for me?
+1034	Please go to see the appraiser.
+1035	What's the matter?
+1036	Ask him when the rabbit appraisal day is.
+1037	You're having your rabbit appraised, Auntie?
+1038	It has grown quite a bit, you see.
+1039	So you are going to enter the contests, Auntie!
+1040	I don't know yet.
+1041	Now, now, enough talk. Hurry along.
+1042	Okay, I've got it.|I'll ask about the appraisal day.
+1043	Would you go to the mountain hut for me?
+1044	I'd like to play gateball with the man at the hut.
+1045	You two are good friends, huh?
+1046	We certainly are!
+1047	So go and ask him to play gateball with me.
+1048	And ask him what day is good. I'm counting on you.
+1049	Okay, I've got it.|I'll go and ask him.
+1050	Welcome back.
+1051	I'm back! I bought it, Auntie. This is right, isn't it?
+1052	Yes, that's the one. My rabbit was getting hungry.
+1053	Thank you for helping. Here, have some pocket money.
+1054	Hooray!!! Now I can buy food for my pet!
+1055	Well, I'm going now, Auntie. Tell me if you need anything.
+1056	I'm back! I asked him, Auntie.
+1057	Oh, good. What did the zookeeper say?
+1058	Well, he said it's stress. It may not be getting enough exercise.
+1059	Not enough exercise?
+1060	He said you should let it play outside.
+1061	I see. I don't take it out much. I'll do that from now on.
+1062	Hooray!!! Now I can buy a toy for my pet!
+1063	Well, I'm going now, Auntie.
+1064	Tell me if you need anything. Bye-bye!
+1065	I'm back! I asked, Auntie.
+1066	Oh, good. When is it?
+1067	Um, on Mondays and Thursdays.
+1068	Oh, those days? Good, I'm free then.
+1069	Thank you. Here, have some pocket money.
+1070	I'm back!|I went to see her, Auntie.
+1071	Was the fortune-teller doing well?
+1072	She was!
+1073	Next time, she's going
+1074	Next time, she's going
+1075	to tell my fortune too!
+1076	Is that so?
+1077	Then why not ask her about your love life?
+1078	Is there someone you like?
+1079	Huh?!|There's no one like that!
+1080	Huh?!|There's no one like that!
+1081	Look at you blush! Well, you'll meet someone someday.
+1082	How did it go?
+1083	Well, he said it's not decided yet.
+1084	He said he'll put up a notice when it is.
+1085	I see.|That's too bad.
+1086	Thank you. Here, have some pocket money.
+1087	Well, I'm going now, Auntie. Tell me if you need anything. Bye-bye!
+1088	Did he say he'll play?
+1089	Yes, he said he will.
+1090	Oh, good. And what day is he free?
+1091	Um, Thursday, I think.
+1092	Thursday, is it?|I can't wait. Hee hee!
+1093	You look happy, Auntie.|You're all excited!
+1094	What are you saying? Now, now, run along home.
+1095	Before you go, here's some pocket money.
+1096	Do you still have a question?
+1097	No, nothing.
+1098	Then hurry along, please.
+1099	I'm off!
+1100	So you came to see me!|How are you these days?
+1101	I'm really into raising a pet right now.
+1102	A pet, is it? But isn't it hard work to raise one?
+1103	Not at all. Once you have one, you get attached. It's so cute!
+1104	Hmm, is that how it is?
+1105	And there are contests too. If you win them,
+1106	you earn the honor of being a Top Breeder!
+1107	So I have to do my best! I'll come and visit again.
+1108	I see.|Come and visit any time.
+1109	Oh, what's the matter?
+1110	I came back again!
+1111	I'm busy today, so another time.
+1112	Okay, see you!
+1113	Congratulations! You won the Voice Contest!
+1114	February's contest is about balance. Do your best next time too!
+1115	Well, look at you! You did it!
+1116	You raised that pet well.|Do your best next time too!
+1117	Darn! You got me.|But I won't lose next time!
+1118	My pet has the edge in the next contest!
+1119	Aww! Lucky you.|And I was so close too...
+1120	I thought I raised my pet well. I'll raise it better next time!
+1121	You beat me!
+1122	But my pet is still cuter!! Next time I'll raise a tougher one!
+1123	Good for you.
+1124	It must have been my good advice.|Wa ha ha!!
+1125	Good for you!
+1126	It's hard to win this Voice Contest, you know.
+1127	Listen well to my advice next time too!
+1128	Congratulations!|A pet really does need a good voice.
+1129	Keep it up and do your best next time too!
+1130	Congratulations! You won the Ball Riding Contest!
+1131	March's contest is all about brains! Do your best!
+1132	You're starting to get the hang of this. Do your best next time too!
+1133	Darn! You got me.|But next time, I won't lose!
+1134	Aww! Lucky you. And I was so close too... I thought I raised my pet well,
+1135	and I was sure I'd win. I'll raise it better next time!
+1136	But my pet has better balance!! Next time I'll pay attention to balance!
+1137	It's hard to win the Ball Riding Contest, you know.
+1138	Congratulations!|A pet really does need good balance.
+1139	Congratulations! You won the Knowledge Contest!
+1140	April's contest takes a talent for drawing.
+1141	Do your best!
+1142	Well, look at you! You raised that pet well.
+1143	Do your best next time too!
+1144	My pet has the edge in the next contest!
+1145	I lost again!|Go easy on me, will you?
+1146	You're just too good. I'll raise my pet better next time!
+1147	You beat me!
+1148	But my pet is still smarter!! Next time I'll raise a real bookworm!
+1149	It's hard to win the Knowledge Contest, you know.
+1150	Congratulations!|A pet really does need brains.
+1151	Congratulations! You won the Drawing Contest!
+1152	May's contest takes strong arms and legs. Well, do your best!
+1153	Now, which pet should I use for the next contest?
+1154	I can't win anymore!
+1155	But my pet still draws better!!
+1156	Next time I'll raise an artist!
+1157	It must have been my good advice.|Wa ha ha ha...
+1158	It's hard to win the Drawing Contest, you know.
+1159	Congratulations!|A pet really does need talent.
+1160	Congratulations! You won the Climbing Contest!
+1161	June's contest is no good if you're tone-deaf. Do your best!
+1162	Hey, kid!|Look at you! You did it!
+1163	My pet has the edge in the next contest!
+1164	Aww......|I couldn't win.|And I was so close too...
+1165	And I raised my pet so well. I'll raise it better next time!
+1166	But my pet is still......!!
+1167	Maybe I'll go with a koala next time.
+1168	You won again? And this time without my advice...
+1169	Hmm!!|You're strong.
+1170	It's hard to win the Climbing Contest, you know.
+1171	Congratulations!|A pet with long arms and legs sure is good.
+1172	Congratulations! You won the Karaoke Contest!
+1173	July's contest is about explosive speed. Do your best!
+1174	You've become a fine breeder. Do your best next time too!
+1175	Why?! Why do I keep losing?! I was sure I had it this time.
+1176	The next contest is mine! It's my turn!
+1177	Argh! This hurts!|It really hurts!
+1178	I'll be kinder to my pet and raise it better next time!
+1179	I'm... I'm about to snap!
+1180	But my pet still sings better!! Next time I'll play it some piano music!
+1181	You're becoming a real breeder now.
+1182	My advice must be the best there is.|Wa ha ha!!
+1183	It's hard to win the Karaoke Contest, you know.
+1184	Congratulations!|A pet really does need an ear for music.
+1185	Congratulations! You won the Ball Catch Contest!
+1186	In August's contest, you have to be good in the water. Do your best!
+1187	Well, you caught that win on a lucky bounce!|Ha ha ha!
+1188	Just kidding!|Hey, don't freeze up on me. Do your best next time too!
+1189	You got me.|But I won't lose next time!
+1190	The next contest is my specialty!
+1191	Aww! I was so close!|Just two more balls!...
+1192	I'll catch them better next time!
+1193	It was just luck!
+1194	But my pet jumped for the balls better. It did drop a few, though.
+1195	It's hard to win the Ball Catch Contest, you know.
+1196	Congratulations!|A pet really does need explosive speed.
+1197	Congratulations! You won the Swimming Contest!
+1198	September's contest is about looks. Do your best!
+1199	In the next contest, I'll show you what I can really do!
+1200	And I was so close too...
+1201	My pet swam so well, though. I'll raise it better next time!
+1202	But my pet swims more gracefully! Maybe I'll raise a kappa next time!
+1203	It must have been my good advice. Maybe you don't need it anymore.
+1204	It's hard to win the Swimming Contest, you know.
+1205	Congratulations!|A pet really must be good in the water.
+1206	Congratulations! You won the Beauty Contest!
+1207	Speed is everything in October's contest. Do your best!
+1208	The honor of a Top Breeder is almost yours!
+1209	Don't mess it up.
+1210	Darn! Argh, this hurts!
+1211	In the next contest, I'll show you what my pet can really do!
+1212	But my pet is more beautiful!! Next time I'll raise it to be even prettier!
+1213	It must have been my good advice.|Wa ha ha ha!!
+1214	It's hard to win the Beauty Contest, you know.
+1215	Congratulations!|A pet really does need good looks.
+1216	Congratulations! You won the Racing Contest!
+1217	November's contest is no good without wings. Do your best!
+1218	You raised that pet well.|The hard part starts now!
+1219	Darn! And I thought I'd show you up for sure this time...
+1220	Aww! I can't win no matter how many times I try.
+1221	I'll raise my pet better next time!
+1222	But my pet has longer legs!
+1223	Maybe I'll raise an ostrich next time!
+1224	It's hard to win the Racing Contest, you know.
+1225	Congratulations!|A pet really must be fast on its feet.
+1226	Congratulations! You won the Flying Contest!
+1227	December's contest takes a good ear for music.
+1228	I've had it! I don't feel like I can win anymore.
+1229	In the next contest, I'll challenge you with my very best pet!
+1230	If I raise, when I raise, I shall raise...
+1231	I don't even know what I'm saying. But I'll raise it well!
+1232	But my pet has bigger wings...
+1233	Maybe I'll raise a phoenix next time!
+1234	I'll be issuing you a certificate soon. Do your best!
+1235	It's hard to win the Flying Contest, you know.
+1236	Congratulations!|Birds really are the best pets.
+1237	Congratulations! You won the Dance Contest!
+1238	Voice is everything in January's contest. Do your best next time too!
+1239	There's nobody left who can beat you.
+1240	Darn! You got me.|I wasn't planning to lose.
+1241	And my pet was the shining star of the contest!
+1242	I lost...|Next time I'll bet everything on a single contest.
+1243	I'll raise my pet well and become an expert!
+1244	That's it for me!
+1245	I'm changing pets.|See you next year!
+1246	Next time I'll raise one with a good ear for music!
+1247	Impressive!
+1248	If you win them all, I'll give you a certificate.|Wa ha ha!!
+1249	It's hard to win this Dance Contest, you know.
+1250	Maybe you don't need my advice anymore...
+1251	Congratulations!|A pet really must be a good dancer.
