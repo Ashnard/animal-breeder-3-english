@@ -1,6 +1,6 @@
 # Animal Breeder 3 - English translation
 
-Unofficial English fan translation of *Animal Breeder 3* (J-Wing, 1999) for Game Boy Color. The story, menus, animal names and graphics are all in English. The current version is **v1.0-beta**.
+Unofficial English fan translation of *Animal Breeder 3* (J-Wing, 1999) for Game Boy Color. The story, menus, animal names and graphics are all in English. The current version is **v1.0-beta2**.
 
 <img src="preview/title.png" alt="Title screen" width="480">
 
@@ -8,7 +8,7 @@ Unofficial English fan translation of *Animal Breeder 3* (J-Wing, 1999) for Game
 
 You need your own clean copy of the Japanese game. No ROM is included.
 
-1. Download the zip from [Releases](https://github.com/Ashnard/animal-breeder-3-english/releases) and unzip it to get `Animal_Breeder_3_EN_v1.0-beta.bps`.
+1. Download the zip from [Releases](https://github.com/Ashnard/animal-breeder-3-english/releases) and unzip it to get `Animal_Breeder_3_EN_v1.0-beta2.bps`.
 2. Open [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in your browser, or use [Flips](https://github.com/Alcaro/Flips) on your computer.
 3. Choose your Japanese ROM as the original file and the `.bps` as the patch.
 4. Apply the patch and save the new `.gbc` file.
@@ -16,12 +16,12 @@ You need your own clean copy of the Japanese game. No ROM is included.
 
 If the patcher reports a wrong checksum, your ROM isn't the clean Japanese version. Compare it with these values:
 
-| | Japanese original | Patched v1.0-beta |
+| | Japanese original | Patched v1.0-beta2 |
 |---|---|---|
 | Size | 4,194,304 bytes | 4,194,304 bytes |
-| CRC32 | `C62A4C30` | `7693F6CA` |
-| MD5 | `3f0f1cc327ff1be267b226b85b7a11c6` | `a2627baa301965ff1967b730cb0dd7a3` |
-| SHA-1 | `f5e6e770a681bb6eba255e2584f9ed343e5d9f98` | `19a80d659ed5a4c9e4b03754bf03fbbbe08b0333` |
+| CRC32 | `C62A4C30` | `B09BDBFA` |
+| MD5 | `3f0f1cc327ff1be267b226b85b7a11c6` | `abeb2aec63d066686382f2e041546781` |
+| SHA-1 | `f5e6e770a681bb6eba255e2584f9ed343e5d9f98` | `afe0807c606908e68ccecf90049298f5c7b24732` |
 
 ## Screenshots
 

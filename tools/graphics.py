@@ -213,7 +213,7 @@ CREDITS = {  # rectangles are cleared per line; first item of a line: heading sq
 }
 
 SKILLS = ['Shake', 'Lie Down', 'Shopping', 'Greeting', 'Repent', 'Fake Nap', 'Play Dead', 'Run Away', 'Dash', 'Jump', 'Flip', 'Fly',
-          'Swimming', 'Climbing', 'Ball Ride', 'Fetch', 'Fighting', 'Strong', 'Mighty', 'Pose', 'Drawing', 'Style', 'Good Ear', 'Singing',
+          'Swimming', 'Climbing', 'Ball Ride', 'Ball Catch', 'Fighting', 'Strong', 'Mighty', 'Pose', 'Drawing', 'Style', 'Good Ear', 'Singing',
           'Dancing', 'Balance', 'Diligent', 'Tough', 'Frail', 'Cute', 'Handy', 'Clumsy', 'Forgetful', 'Big Eater', 'Nibbler', 'Surly',
           'Carefree', 'Tidy', 'Charming', 'No Baths', 'Morals', 'Insight', 'Memory', 'Math', 'Direction', 'Shedding', 'Hibernate', 'Webbed']
 

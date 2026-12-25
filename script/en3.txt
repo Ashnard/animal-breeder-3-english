@@ -62,7 +62,7 @@
 1313	{1C00} can't enter|the Ball Catch Contest.
 1314	The winner of this Ball Catch Contest will receive a trophy!
 1315	Ball Catch
-1316	In the Ball Catch Contest, pets with the Fetch skill do well!!
+1316	In the Ball Catch Contest, pets with the Ball Catch skill do well!!
 1317	{1C00} can't enter|the Climbing Contest.
 1318	The winner of this Climbing Contest will receive a trophy!
 1319	Climbing Contest
@@ -322,7 +322,7 @@
 1781	Cranky
 1782	Selfish
 1783	Contrary
-1784	Cold
+1784	Aloof
 1785	Gloomy
 1786	Hardheaded
 1787	Narcissist
@@ -437,7 +437,7 @@
 2774	I won't forget...|I'll never forget you, {1C00}...
 2775	It was so sudden...|An angel took {1C00} and
 2776	flew off into the sky.
-2777	Forgive me, {1C00}...|Because of me, you....
+2777	Forgive me, {1C00}...|Because of me, you...
 2778	You have no pets in the zoo's care,
 2779	so please choose a new pet at my big sister's place.
 2780	It can't be helped. Choose one from the crystal ball.
@@ -457,7 +457,7 @@
 2795	the skill "Swimming"!
 2796	the skill "Climbing"!
 2797	the skill "Ball Ride"!
-2798	the skill "Fetch"!
+2798	the skill "Ball Catch"!
 2799	the skill "Fighting"!
 2800	the skill "Strong"!
 2801	the skill "Mighty"!

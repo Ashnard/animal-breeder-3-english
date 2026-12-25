@@ -1,6 +1,6 @@
 """Fit the English script into its windows and rebuild every script object.
 
-script/en*.txt lines are "KEY<TAB>TEXT". KEY is a unit number from script/jp.txt or OBJECT@NUMBER to override
+script/en*.txt lines are "KEY<TAB>TEXT". KEY is a unit number (tools/units.py lists them with the Japanese) or OBJECT@NUMBER to override
 it in one object. TEXT: | newline, ^ page break, @N pen to cell N, {1C00} inline op, <none> removes the unit.
 """
 import collections, re, sys

@@ -162,7 +162,7 @@
 914	Is he? Well, don't worry. He is a good man.
 915	You're very welcome.
 916	You still have questions? I've told you all I know.
-917	.......
+917	......
 918	Do you need something?
 919	You still have questions? I've told you all I know.
 920	Do you need something?
@@ -436,7 +436,7 @@
 1188	Just kidding!|Hey, don't freeze up on me. Do your best next time too!
 1189	You got me.|But I won't lose next time!
 1190	The next contest is my specialty!
-1191	Aww! I was so close!|Just two more balls!...
+1191	Aww! I was so close!|Just two more balls...
 1192	I'll catch them better next time!
 1193	It was just luck!
 1194	But my pet jumped for the balls better. It did drop a few, though.

@@ -1,4 +1,4 @@
-"""Proportional text renderer. See docs/re/text.md for the original print path it replaces."""
+"""Proportional text renderer. The comments in SRC name the original routine each part replaces."""
 import asm
 import font
 

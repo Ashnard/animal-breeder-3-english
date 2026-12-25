@@ -21,10 +21,10 @@
 370	Other
 371	Go Out
 372	Diary
-373	Mood improved!
+373	Joy went up!
 374	Heart became kinder!
 375	Personality became brighter!
-376	Mood got worse.
+376	Joy went down.
 377	Heart became tougher!
 378	Personality became gloomier.
 379	Looks like a hearty meal!
@@ -334,11 +334,11 @@
 687	For everyone playing for the first time, let me explain the world of Animal Breeder 3.
 688	In this world, you will be raising animals,
 689	and each animal has its own special traits. Use them well as you raise your pet.
-690	First, your animal has "Health", which shows how its body feels,
-691	and "Mood", which shows how its mind feels.
-692	If its Health or Mood is bad, it may get sick, so please be careful.
-693	When its Health is bad, choose "Rest" to give your animal a break.
-694	When its Mood is bad, take it for a walk or something to cheer it up.
+690	First, your animal has "Fit", which shows how its body feels,
+691	and "Joy", which shows how its mind feels.
+692	If Fit or Joy is low, your animal may get sick, so please be careful.
+693	When Fit is low, choose "Rest" to give your animal a break.
+694	When Joy is low, take your animal for a walk or something to cheer it up.
 695	Your animal also has four abilities:
 696	Stamina, Smarts, Dexterity and Beauty.
 697	You can check these abilities with "Observe".
@@ -370,7 +370,7 @@
 723	How wonderful.|It's a baby|{1C02}!
 724	This newborn pet...|What will you do with it?
 725	@1Raise|@1Leave in care|@1Donate
-726	The care center is full, so they cannot take in your current pet.
+726	The animal care center is full, so they cannot take in your current pet.
 727	What will you do?|Release {1C00}|Give up new pet
 728	Then give it a name.
 729	There are too many animals. They cannot take in any more.
